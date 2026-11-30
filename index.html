@@ -48,7 +48,7 @@
     <p class="creed">의도한 경험이 플레이어에게 <mark>닿을 때까지</mark>,<br>직접 만들고 <mark>플레이로 확인</mark>합니다.</p>
     <ol class="principles">
       <li class="rise"><b>01</b><h3>플레이로 검증합니다</h3><p><strong>테스트 → 원인 파악 → 수정 → 재테스트</strong>를 반복하고, 난이도의 적정선은 직접 플레이하며 찾습니다.</p></li>
-      <li class="rise"><b>02</b><h3>만들 수 있는 건 직접 만듭니다</h3><p>더미맵, 배치, 기믹 블루프린트, 라이트와 포스트프로세스, UI 위젯까지 <strong>엔진에서 직접</strong> 짓습니다.</p></li>
+      <li class="rise"><b>02</b><h3>만들 수 있는 건 직접 만듭니다</h3><p>더미맵, 배치, 라이트와 포스트프로세스, UI 위젯은 <strong>엔진에서 직접</strong> 짓고, 기믹 블루프린트는 AI로 구현합니다.</p></li>
       <li class="rise"><b>03</b><h3>AI는 반복을 줄이는 툴로 씁니다</h3><p>AI는 결과물을 대신 만들 때보다 <strong>반복 작업을 줄이는 툴을 직접 만들 때</strong> 더 큰 힘을 냅니다. 판단은 제가 합니다.</p></li>
     </ol>
   </section>
@@ -59,7 +59,7 @@
     <h2>검증을 통과해야 다음 단계로 넘깁니다.</h2>
     <ol class="flow">
       <li class="rise"><b>01 · Plan</b><h3>기획</h3><p>의도와 예외를 정의하고, 목표와 검토 기준을 정합니다.</p></li>
-      <li class="rise"><b>02 · Build</b><h3>구현</h3><p>엔진에서 직접 만들고, MCP로 블루프린트와 UI 구현을 돕게 합니다.</p></li>
+      <li class="rise"><b>02 · Build</b><h3>구현</h3><p>엔진에서 직접 만들고, 블루프린트는 MCP로 연결한 AI로 구현합니다.</p></li>
       <li class="rise hl"><b>03 · Check</b><h3>AI 검증</h3><p>수치 툴과 플레이 시뮬레이터로 막히는 곳을 먼저 찾습니다.</p></li>
       <li class="rise"><b>04 · Play</b><h3>플레이 테스트</h3><p>적절한 값만 게임에 넣고 실제 플레이로 확인합니다.</p></li>
       <li class="rise"><b>05 · Share</b><h3>전달</h3><p>문제는 재현 순서 · 원인 · 수정안으로 담당자에게 요청합니다.</p></li>
@@ -123,8 +123,8 @@
     <p class="sec-lead">결과물은 AI에 맡기지 않고, 플레이 검증 시간을 줄이는 툴을 AI로 직접 만듭니다. 무엇을 만들지와 통과 기준은 제가 정합니다.</p>
     <ul class="ai-how">
       <li class="rise"><b>세션 분업</b><p>마스터 세션 아래 <strong>기획 · 검토 · 위키 · 구현</strong> 세션을 두고, 마스터 하나에서 전체를 판단합니다.</p></li>
-      <li class="rise"><b>AI 스킬</b><p>반복되는 기믹 문서화를 스킬로 만들어, 기획부터 요청 문서까지 <strong>1시간 안</strong>에 씁니다.</p></li>
-      <li class="rise"><b>MCP 연결</b><p>엔진과 AI를 연결해 블루프린트 · UI 구현을 돕게 하고, 직접 만든 블루프린트를 검토받습니다.</p></li>
+      <li class="rise"><b>AI 스킬</b><p>반복되는 기믹 문서화를 스킬로 만들어, 기획부터 요청 문서까지 <strong>빠르게</strong> 작성합니다.</p></li>
+      <li class="rise"><b>MCP 연결</b><p>엔진과 AI를 연결해 기믹 블루프린트는 AI로 구현하고, UI 구현도 돕게 합니다.</p></li>
     </ul>
     <h3 class="sub"><span class="en-s">My Tools</span> AI로 만든 검증 툴 3종</h3>
     <div class="cards three">
