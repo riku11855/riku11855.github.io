@@ -427,3 +427,5 @@ p strong, p mark, p b, li > p strong, .solve mark, .big-body p strong { backgrou
 html, body, body * { font-family: "Pretendard", "Malgun Gothic", sans-serif !important; }
 body * { font-weight: 400; }
 h1, h2, h3, b, strong, .btn, .arrow-link, .menu a.on, .mono, .blk, .pitch, .card h3, .big h3, .rail-h, .solve span { font-weight: 700 !important; }
+/* 큰 카드: 그림 열 빈칸 줄이기 */
+.big { align-items: center !important; }
