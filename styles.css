@@ -292,3 +292,20 @@ a.big-shot .play { font-size: 26px; }
 }
 #level .big-shot { aspect-ratio: 16 / 9; background: #fff; }
 #level .big-shot img { object-fit: contain; }
+
+/* ===== 썸네일 잘림 없이: 이미지 원래 비율 유지 ===== */
+.big-shot, .card-shot, .cards.two .card-shot, .cards.three .card-shot, #level .big-shot { aspect-ratio: auto; }
+.big-shot img, .card-shot img, .strip img, .mini img { height: auto; aspect-ratio: auto; object-fit: contain; }
+.strip img { object-position: center; }
+#level .big-shot { background: #fff; }
+.strip-h { margin: 32px 0 -12px; color: var(--quiet); font-family: var(--mono); font-size: var(--fs-small); letter-spacing: 1.6px; font-weight: 600; }
+.strip figcaption b { color: var(--point); }
+
+/* 큰 카드: 이미지 왼쪽, 설명 오른쪽 (세로로 길어지지 않게) */
+.big { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 36px; align-items: start; }
+.big-body { grid-template-columns: minmax(0, 1fr); gap: 14px; padding: 0; }
+.big h3 { margin-top: 10px; }
+.big .strip, .big .strip-h { grid-column: 1 / -1; }
+.big .strip-h { margin: 4px 0 -22px; }
+.big .strip { margin-top: 0; }
+@media (max-width: 1023px) { .big { grid-template-columns: minmax(0, 1fr); gap: 20px; } }

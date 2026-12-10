@@ -13,7 +13,7 @@
   <div class="wrap top-in">
     <a class="logo" href="#top">곽태우<span>.</span></a>
     <nav class="menu" aria-label="주요 메뉴">
-      <a href="#about">철학</a>
+      <a href="#about">소개</a>
       <a href="#work">팀 프로젝트</a>
       <a href="#level">레벨 창작</a>
       <a href="#ai">AI 활용</a>
@@ -47,13 +47,13 @@
   </section>
 
   <!-- 철학 -->
-  <section id="about" class="sec wrap" data-label="철학">
+  <section id="about" class="sec wrap" data-label="소개">
     <p class="mono">01 · About</p>
     <p class="creed">의도한 경험이 플레이어에게 <mark>닿을 때까지</mark>,<br>직접 만들고 <mark>플레이로 확인</mark>합니다.</p>
     <ol class="principles">
-      <li class="rise"><b>01</b><h3>플레이로 검증합니다</h3><p><strong>테스트 → 원인 파악 → 수정 → 재테스트</strong>를 반복하고, 난이도의 적정선은 직접 플레이하며 찾습니다.</p></li>
-      <li class="rise"><b>02</b><h3>만들 수 있는 건 직접 만듭니다</h3><p>더미맵, 배치, 라이트와 포스트프로세스, UI 위젯은 <strong>엔진에서 직접</strong> 짓고, 기믹 블루프린트는 AI로 구현합니다.</p></li>
-      <li class="rise"><b>03</b><h3>AI는 반복을 줄이는 툴로 씁니다</h3><p>AI는 결과물을 대신 만들 때보다 <strong>반복 작업을 줄이는 툴을 직접 만들 때</strong> 더 큰 힘을 냅니다. 판단은 제가 합니다.</p></li>
+      <li class="rise"><b>01</b><h3>플레이로 검증합니다</h3><p>테스트하고, 원인을 찾아 고치고, 다시 테스트합니다. 난이도의 적정선은 <strong>직접 플레이하며</strong> 찾습니다.</p></li>
+      <li class="rise"><b>02</b><h3>만들 수 있는 건 직접 만듭니다</h3><p>더미맵, 배치, 라이트와 포스트프로세스, UI 위젯은 <strong>엔진에서 직접</strong> 만듭니다. 맡은 기믹 블루프린트는 MCP로 연결한 AI로 구현합니다.</p></li>
+      <li class="rise"><b>03</b><h3>AI는 반복을 줄이는 툴로 씁니다</h3><p>AI에게 결과물을 맡기지 않고, <strong>반복 작업을 줄이는 툴</strong>을 AI로 만듭니다. 판단과 통과 기준은 제가 정합니다.</p></li>
     </ol>
     <a class="next" href="#work"><small>다음</small>팀 프로젝트<span aria-hidden="true">↓</span></a>
   </section>
@@ -75,8 +75,8 @@
           <p class="role">레벨 기획 · UI 제작 · 그래픽 세팅</p>
         </div>
         <div>
-          <p><strong>1챕터 레벨</strong>을 지형과 객체 배치부터 라이트·포스트프로세스까지 엔진에서 직접 만들고, 몬스터 배치와 시야, 수레 동행 잠입 구간을 설계했습니다. UI는 HUD · 팝업 · 메인 메뉴 · 설정창을 위젯 구현까지 맡았습니다.</p>
-          <p class="solve"><span>문제 해결</span>적이 몰리는 구간에서 막힘 <i>→</i> AI 플레이 시뮬레이션으로 원인 확인 <i>→</i> <mark>시야 · 거리 조절로 1대1 교전 유지</mark></p>
+          <p><strong>1챕터 레벨</strong>을 지형과 객체 배치부터 라이트, 포스트프로세스까지 엔진에서 직접 만들었습니다. 몬스터 배치와 시야, 수레와 함께 이동하는 잠입 구간을 설계했고, HUD와 팝업, 메인 메뉴, 설정창은 기획부터 위젯 구현까지 맡았습니다.</p>
+          <p class="solve"><span>문제 해결</span>적이 한곳에 몰려 막히던 구간을 AI 플레이 시뮬레이션으로 확인하고, <mark>몬스터 시야와 거리를 조절해 1대1 교전</mark>이 이어지게 했습니다.</p>
           <div class="links">
             <button type="button" class="arrow-link video-btn" data-youtube="USsl5QvzJMU" data-title="월하일검 플레이 영상">플레이 영상 <span>→</span></button>
             <a class="arrow-link build-btn" data-href="" data-pending="레벨 기획서 웹 요약판 준비 중" target="_blank" rel="noopener">레벨 기획서 웹 요약판 <span>→</span></a>
@@ -99,7 +99,7 @@
         </div>
         <div>
           <p>프로그래머에게 요청한 JSON 구조로 웨이브를 직접 배치하고, 반복 테스트로 수치를 맞췄습니다. G-Star 현장에서는 관람객 반응을 보고 <strong>보스 속도를 그날 바로</strong> 고쳤습니다.</p>
-          <p class="solve"><span>문제 해결</span>숙련자 기준이던 공격 전조 <i>→</i> 처음 하는 사람 기준으로 반복 테스트 <i>→</i> <mark>전조 시간 두 배로</mark></p>
+          <p class="solve"><span>문제 해결</span>숙련자 기준으로 맞춰져 있던 공격 전조를 처음 하는 사람 기준으로 다시 테스트해 <mark>전조 시간을 두 배로</mark> 늘렸습니다.</p>
           <div class="links">
             <button type="button" class="arrow-link video-btn" data-youtube="5NVwIerlEGE" data-title="RollingLeo 플레이 영상">플레이 영상 <span>→</span></button>
             <a class="arrow-link build-btn" data-href="https://drive.google.com/drive/folders/1o6XFqsE9bhwoIKULWjw7GGeY5ddQg4ar?usp=sharing" target="_blank" rel="noopener">빌드 다운로드 <span>→</span></a>
@@ -117,7 +117,7 @@
 
     <article class="big rise">
       <a class="big-shot" href="assets/documents/level-design-portfolio.pdf" target="_blank" rel="noopener">
-        <img src="assets/images/lop-p-route.webp" alt="광장과 하수도 동선 설정 지도, 주 동선 · 선택 동선 · 정비 동선 표시" loading="lazy">
+        <img src="assets/images/lop-pg18.webp" alt="광장과 하수도 동선 설정 지도와 동선 개요 표" loading="lazy">
         <span class="shot-over"><span class="play">↗</span><span>기획서 PDF 보기</span></span>
       </a>
       <div class="big-body">
@@ -130,7 +130,7 @@
           </ol>
         </div>
         <div>
-          <p>Lies of P의 레벨을 분석해 규격으로 정리하고, 그 규격으로 <strong>오염 기믹이 있는 새 레벨</strong>을 기획했습니다. 더미맵과 레벨에 쓴 언리얼 기능은 <strong>혼자 구현</strong>했습니다.</p>
+          <p>Lies of P의 레벨을 분석해 규격으로 정리하고, 그 규격으로 <strong>오염 기믹이 있는 새 레벨</strong>을 기획했습니다. 더미맵과 레벨에 쓴 언리얼 기능은 혼자 구현했습니다.</p>
           <ul class="intents">
             <li><b>동선 유도</b>시각적 심리를 활용한 자연스러운 탐색 유도</li>
             <li><b>적 배치</b>환경을 활용한 전투와 전투 학습 유도</li>
@@ -142,10 +142,17 @@
           </div>
         </div>
       </div>
+      <h4 class="strip-h">기획</h4>
       <div class="strip">
-        <figure class="rise"><img src="assets/images/lop-p-intent.webp" alt="레벨 디자인 의도 4가지" loading="lazy"><figcaption><b>의도</b>설계 원칙 4가지</figcaption></figure>
-        <figure class="rise"><img src="assets/images/lop-p-flow.webp" alt="광장 초입 구간의 인게임 화면과 구간 목표" loading="lazy"><figcaption><b>구간 상세</b>광장 초입 목표와 배치</figcaption></figure>
-        <figure class="rise"><img src="assets/images/lop-dummy.webp" alt="3D 더미맵 탑뷰와 NavMesh" loading="lazy"><figcaption><b>더미맵</b>탑뷰 · NavMesh</figcaption></figure>
+        <figure class="rise"><img src="assets/images/lop-pg06.webp" alt="레벨디자인 의도 4가지 설계 원칙" loading="lazy"><figcaption><b>의도</b>설계 원칙 4가지</figcaption></figure>
+        <figure class="rise"><img src="assets/images/lop-pg08.webp" alt="레벨 테마와 구역별 긴장도 그래프" loading="lazy"><figcaption><b>테마</b>구역별 긴장도</figcaption></figure>
+        <figure class="rise"><img src="assets/images/lop-pg11.webp" alt="3D 더미맵 탑뷰와 NavMesh, 250m 규격" loading="lazy"><figcaption><b>더미맵</b>탑뷰와 NavMesh</figcaption></figure>
+      </div>
+      <h4 class="strip-h">구역 상세</h4>
+      <div class="strip">
+        <figure class="rise"><img src="assets/images/lop-pg19.webp" alt="광장 초입 구간 인게임 화면과 구간 목표" loading="lazy"><figcaption><b>01 광장</b>안전 구역과 랜드마크로 첫 동선 유도</figcaption></figure>
+        <figure class="rise"><img src="assets/images/lop-pg24.webp" alt="하수도 구간 인게임 화면과 구간 목표" loading="lazy"><figcaption><b>02 하수도</b>오염수 위 교전과 포지셔닝 학습</figcaption></figure>
+        <figure class="rise"><img src="assets/images/lop-pg42.webp" alt="창고 입구 구간 인게임 화면과 구간 목표" loading="lazy"><figcaption><b>03 창고</b>정예 전투 뒤 보상으로 긴장 완화</figcaption></figure>
       </div>
     </article>
 
@@ -164,9 +171,9 @@
     <h2>수치는 감이 아니라 <mark>근거</mark>로 정합니다.</h2>
     <p class="sec-lead">결과물은 AI에 맡기지 않고, 플레이 검증 시간을 줄이는 툴을 AI로 직접 만듭니다. 무엇을 만들지와 통과 기준은 제가 정합니다.</p>
     <ul class="ai-how">
-      <li class="rise"><b>세션 분업</b><p>마스터 세션 아래 <strong>기획 · 검토 · 위키 · 구현</strong> 세션을 두고, 마스터 하나에서 전체를 판단합니다.</p></li>
+      <li class="rise"><b>세션 분업</b><p>마스터 세션 아래 <strong>기획, 검토, 위키, 구현</strong> 세션을 나누고, 전체 판단은 마스터 세션에서 합니다.</p></li>
       <li class="rise"><b>AI 스킬</b><p>반복되는 기믹 문서화를 스킬로 만들어, 기획부터 요청 문서까지 <strong>빠르게</strong> 작성합니다.</p></li>
-      <li class="rise"><b>MCP 연결</b><p>엔진과 AI를 연결해 기믹 블루프린트는 AI로 구현하고, UI 구현도 돕게 합니다.</p></li>
+      <li class="rise"><b>MCP 연결</b><p>언리얼과 AI를 MCP로 연결해 맡은 기믹 블루프린트를 구현하고, UI 위젯 작업에도 씁니다.</p></li>
     </ul>
     <h3 class="sub"><span class="en-s">My Tools</span> AI로 만든 검증 툴 3종</h3>
     <div class="cards three">
@@ -195,7 +202,7 @@
         </div>
         <p class="card-q">UI 한 줄 고칠 때마다 엔진을 열어야 할까?</p>
         <h3>UI Tool <span>UI 조절 툴</span></h3>
-        <p class="card-res"><span>결과</span>엔진을 열지 않고 설정창 · 팝업 · HUD 수정과 확인 반복</p>
+        <p class="card-res"><span>결과</span>엔진을 열지 않고 설정창, 팝업, HUD를 고치고 확인</p>
       </article>
     </div>
     <a class="next" href="#flow"><small>다음</small>워크플로우<span aria-hidden="true">↓</span></a>
