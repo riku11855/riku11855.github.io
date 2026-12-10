@@ -86,7 +86,7 @@ section[id]{scroll-margin-top:96px}
 .dock-tip small{font-size:13px!important}
 .tc3>div{padding:28px var(--pad)}.tc3 .tcd:last-child{margin-bottom:0!important}
 /* 글꼴: Pretendard 전체판 */
-@font-face{font-family:"Pretendard";src:url("../assets/fonts/PretendardVariable.woff2") format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Pretendard";src:url("font/PretendardVariable.woff2") format("woff2");font-weight:100 900;font-display:swap}
 body,button,input{font-family:"Pretendard",-apple-system,"Malgun Gothic",sans-serif!important}
 /* 글자 크기 단계 정리 */
 .hero .core,main .core{font-size:var(--f-card)!important}
@@ -98,8 +98,8 @@ body,button,input{font-family:"Pretendard",-apple-system,"Malgun Gothic",sans-se
 body,button,input{font-family:"SCDreamFull","Pretendard",-apple-system,"Malgun Gothic",sans-serif!important}
 body *{font-weight:400}h1,h2,h3,b,strong,.lab,.kicker,.gno,.pmeta,.tochd,.bt.on,.dock-tip b,.zd dt,.core,.brand,dt,th{font-weight:700!important}
 /* 글꼴 확정: 에스코어드림 전체판 (4=400, 6=700) */
-@font-face{font-family:"SCDreamW";src:url("../assets/fonts/SCDream4.woff2") format("woff2"),url("../assets/fonts/SCDream4.woff2") format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:"SCDreamW";src:url("../assets/fonts/SCDream6.woff2") format("woff2"),url("../assets/fonts/SCDream6.woff2") format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"SCDreamW";src:url("font/SCDream4.woff2") format("woff2"),url("../assets/fonts/SCDream4.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"SCDreamW";src:url("font/SCDream6.woff2") format("woff2"),url("../assets/fonts/SCDream6.woff2") format("woff2");font-weight:700;font-display:swap}
 body,button,input,h1,h2,h3,p,a,span,li,dt,dd,small,b,figcaption,footer{font-family:"SCDreamW",sans-serif!important}
 /* 전체 흐름 */
 .flow{margin:0 0 40px;padding:var(--pad);background:#141922;border:1px solid #232a36;border-radius:16px}
@@ -125,9 +125,8 @@ body,button,input,h1,h2,h3,p,a,span,li,dt,dd,small,b,figcaption,footer{font-fami
 body *[style*="600"],h1,h2,h3,.core,.bt.on,.brand,.cur{font-weight:700!important}
 .hero .core,main .core{font-weight:700!important}
 /* 글꼴 확정: Freesentation 가변 (400 / 700만 사용) */
-@font-face{font-family:"FreesentationW";src:url("../assets/fonts/FreesentationVF.woff2") format("woff2-variations"),url("../assets/fonts/FreesentationVF.woff2") format("woff2"),url("../assets/fonts/FreesentationVF.woff2") format("woff2");font-weight:100 800;font-display:swap}
+@font-face{font-family:"FreesentationW";src:url("font/FreesentationVF.woff2") format("woff2-variations"),url("font/FreesentationVF.woff2") format("woff2"),url("../assets/fonts/FreesentationVF.woff2") format("woff2");font-weight:100 800;font-display:swap}
 body,button,input,h1,h2,h3,p,a,span,li,dt,dd,small,b,figcaption,footer{font-family:"FreesentationW",sans-serif!important}
-
-/* 글꼴: Freesentation(가변) 하나, 굵기 400/700 */
-@font-face { font-family: "Freesentation"; font-weight: 100 900; font-display: swap; src: url("../assets/fonts/FreesentationVF.woff2") format("woff2"); }
-html, body, body * { font-family: "Freesentation", "Malgun Gothic", sans-serif !important; }
+.scope{margin:20px 0 0;font-size:var(--f-lab)!important;font-weight:700;letter-spacing:.12em;color:var(--acc,#61cbf4)}
+.hero .scope+.core{margin-top:8px}
+.fullw video{width:100%;aspect-ratio:16/9;display:block;border-radius:16px;background:#000;border:1px solid #232a36}
