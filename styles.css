@@ -435,3 +435,9 @@ html { scroll-behavior: smooth !important; }
 .rail { width: 200px !important; right: 24px !important; display: none !important; }
 .rail a { padding: 8px 16px; }
 @media (min-width: 1760px) { .rail { display: flex !important; } }
+
+/* 글꼴: 에스코어드림 전체 파일(13,494자), 굵기 400/700 두 개 */
+@font-face { font-family: "SCDreamFull"; font-weight: 400; font-display: swap; src: url("assets/fonts/SCDream4.woff2") format("woff2"); }
+@font-face { font-family: "SCDreamFull"; font-weight: 700; font-display: swap; src: url("assets/fonts/SCDream6.woff2") format("woff2"); }
+:root { --font: "SCDreamFull", "Malgun Gothic", sans-serif; }
+html, body, body * { font-family: "SCDreamFull", "Malgun Gothic", sans-serif !important; }
