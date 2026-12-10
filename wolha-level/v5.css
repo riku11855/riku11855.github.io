@@ -27,3 +27,10 @@
 @media (max-width:1180px){.toc li.sub a{white-space:nowrap;border-left:0;border-radius:999px;font-size:13px;padding:6px 12px}}
 @media (max-width:860px){.ovw2,.tc2,.two,.pane{grid-template-columns:1fr}.gc2{flex-basis:88%}.tc2>div{padding:22px}.pane{padding:18px}.sec{padding-top:72px}}
 .pmedia [hidden],.back2[hidden]{display:none!important}
+/* 명세 반영: 섹션 명도 번갈아 / 캐러셀 2장 / 마지막 정의 강조 */
+#ov,#tech,#full{background:#12161c;box-shadow:0 0 0 100vmax #12161c;clip-path:inset(0 -100vmax);padding-bottom:90px}
+.sec{padding-bottom:90px}
+.gc2{flex-basis:calc((100% - 20px)/2)}
+.tc2 dd:last-child{color:#fff;font-weight:700}
+.sh h2{font-weight:700}
+@media (max-width:860px){.gc2{flex-basis:88%}}
