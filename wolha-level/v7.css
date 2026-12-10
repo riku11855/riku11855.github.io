@@ -30,3 +30,9 @@ main p b,.pbig b,.lede b{color:inherit!important;font-weight:inherit!important}
 .gres{font-weight:400}
 .side2 p.lab,main p.lab{font-size:var(--f-lab)!important}
 .side2 p b{font-weight:700!important}
+
+/* 글꼴 통일: 전체 글자가 든 Pretendard, 굵기 400/700 */
+@font-face { font-family: "PretendardFull"; src: url("../assets/fonts/PretendardVariable.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+html, body, body * { font-family: "PretendardFull", "Malgun Gothic", sans-serif !important; }
+body *:not(h1):not(h2):not(h3):not(h4):not(b):not(strong):not(th) { font-weight: 400; }
+h1, h2, h3, h4, b, strong, th { font-weight: 700 !important; }
