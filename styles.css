@@ -387,4 +387,5 @@ body { background: radial-gradient(1200px 600px at 50% -200px, #16263a, var(--bg
 @media (min-width: 1700px) { .rail { display: flex; } }
 @media (max-width: 760px) { .sec { padding-top: 64px; } .big { padding: 20px 16px; } }
 @media (min-width: 1700px) { main .wrap, .foot.wrap { margin-left: max(32px, calc((100vw - 300px - 1180px) / 2)); margin-right: auto; } }
-.strip.moon { grid-template-columns: minmax(0, 640px); justify-content: center; }
+.strip.moon { grid-template-columns: minmax(0, 1fr); }
+.strip.moon a { background: #0d1015; }
