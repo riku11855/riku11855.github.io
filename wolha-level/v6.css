@@ -4,3 +4,5 @@
 .pane{grid-template-columns:minmax(0,1fr) minmax(0,1.7fr)}.pmedia video{aspect-ratio:16/9;object-fit:contain}
 .fullv img{aspect-ratio:16/9;object-fit:contain;background:#000}
 .ovtxt p{line-height:1.8}
+@media (min-width:1600px){.wrap{max-width:1760px;padding-right:360px}.sitein{max-width:1760px}.toc{right:max(32px,calc((100vw - 1760px)/2 + 32px));width:290px}
+body{font-size:17px}.sh h2{font-size:52px}.tc2 h3,.gc2 h3{font-size:28px}.ptxt h3{font-size:34px}}
