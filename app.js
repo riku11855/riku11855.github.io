@@ -98,7 +98,7 @@ modal?.addEventListener('close', () => frame.replaceChildren());
 
 // 빌드 다운로드 주소가 없으면 준비 중으로 표시합니다.
 document.querySelectorAll('.build-btn').forEach((a) => {
-  if (a.dataset.href) { a.href = a.dataset.href; } else {
+  if (a.dataset.href) { a.href = a.dataset.href; } else if (a.dataset.pending) { a.remove(); } else {
     a.classList.add('is-pending');
     a.setAttribute('aria-disabled', 'true');
     a.textContent = a.dataset.pending || '빌드 준비 중';

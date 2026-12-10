@@ -309,3 +309,4 @@ a.big-shot .play { font-size: 26px; }
 .big .strip-h { margin: 4px 0 -22px; }
 .big .strip { margin-top: 0; }
 @media (max-width: 1023px) { .big { grid-template-columns: minmax(0, 1fr); gap: 20px; } }
+@media (max-width: 760px) { .scroll-cue { display: none; } }
