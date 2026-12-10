@@ -30,6 +30,22 @@ main p b,.pbig b,.lede b{color:inherit!important;font-weight:inherit!important}
 .gres{font-weight:400}
 .side2 p.lab,main p.lab{font-size:var(--f-lab)!important}
 .side2 p b{font-weight:700!important}
+body,button,input{font-family:'Malgun Gothic','맑은 고딕','Apple SD Gothic Neo','Noto Sans KR',sans-serif!important}
+.tcd{margin:0 0 8px!important}.tc2 h3{margin-bottom:16px}
+/* 압축 레이아웃 */
+.core{font-size:var(--f-card);font-weight:600;line-height:1.5;margin:40px 0 0;color:#e8edf3}
+#goals .car{overflow:visible}#goals .track{display:grid!important;grid-template-columns:repeat(3,1fr);gap:var(--gap);transform:none!important;width:auto!important}
+#goals .gc2{width:auto!important;min-width:0!important;height:100%;display:flex;flex-direction:column}
+#goals .gc2 img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.tgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--gap);align-items:stretch}
+.tc3{display:flex;flex-direction:column;background:#141922;border:1px solid #232a36;border-radius:16px;overflow:hidden}
+.tc3 figure{margin:0;position:relative}.tc3 img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.tc3 figcaption{position:absolute;left:12px;bottom:12px;font-size:var(--f-lab);background:rgba(0,0,0,.6);padding:4px 10px;border-radius:999px}
+.tc3>div{padding:var(--pad);flex:1}.tc3 h3{font-size:var(--f-card);margin:0 0 12px}
+.ft{padding:48px 0 80px;color:#8b95a5;font-size:var(--f-lab);border-top:1px solid #232a36;margin-top:96px}
+@media(max-width:900px){#goals .track,.tgrid{grid-template-columns:1fr}}
+#goals .cnav{display:none!important}
+.hero .core,main .core{font-size:28px!important;font-weight:600!important}
 
 /* 글꼴 통일: 전체 글자가 든 Pretendard, 굵기 400/700 */
 @font-face { font-family: "PretendardFull"; src: url("../assets/fonts/PretendardVariable.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
