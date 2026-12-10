@@ -26,3 +26,4 @@
 .toc li.sub a{padding-left:14px;font-size:14px}
 @media (max-width:1180px){.toc li.sub a{white-space:nowrap;border-left:0;border-radius:999px;font-size:13px;padding:6px 12px}}
 @media (max-width:860px){.ovw2,.tc2,.two,.pane{grid-template-columns:1fr}.gc2{flex-basis:88%}.tc2>div{padding:22px}.pane{padding:18px}.sec{padding-top:72px}}
+.pmedia [hidden],.back2[hidden]{display:none!important}
