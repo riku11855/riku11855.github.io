@@ -441,3 +441,16 @@ html { scroll-behavior: smooth !important; }
 @font-face { font-family: "SCDreamFull"; font-weight: 700; font-display: swap; src: url("assets/fonts/SCDream6.woff2") format("woff2"); }
 :root { --font: "SCDreamFull", "Malgun Gothic", sans-serif; }
 html, body, body * { font-family: "SCDreamFull", "Malgun Gothic", sans-serif !important; }
+
+/* 최종: 글자 단계 13/15/17/24/44/64, 굵기 400/700만 */
+.logo { font-size: 17px !important; } .logo span { font-size: inherit !important; }
+.hero-tag, .hero-tag em { font-size: 24px !important; font-weight: 700 !important; }
+.scroll-cue span { font-size: 13px !important; }
+.role, dt, .mini .go { font-size: 15px !important; font-weight: 700 !important; }
+.mail-row .mail { font-size: 24px !important; }
+h2 mark, .creed mark { font-weight: 700 !important; }
+body *:not(h1):not(h2):not(h3):not(b):not(strong):not(dt):not(.role) { font-weight: 400; }
+b, strong, h1, h2, h3, .btn, .arrow-link, .mono, .pitch { font-weight: 700 !important; }
+.hero h1 span { font-size: 24px !important; }
+.creed, .creed mark { font-weight: 700 !important; }
+.zones li b { font-size: 13px !important; }
