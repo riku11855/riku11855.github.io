@@ -104,3 +104,10 @@ document.querySelectorAll('.build-btn').forEach((a) => {
     a.textContent = a.dataset.pending || '빌드 준비 중';
   }
 });
+
+// 목차·메뉴 클릭 시 부드럽게 스크롤
+document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', e => {
+  const t = document.querySelector(a.getAttribute('href')); if (!t) return;
+  e.preventDefault(); window.scrollTo({ top: t.getBoundingClientRect().top + scrollY - 72, behavior: 'smooth' });
+  history.replaceState(null, '', a.getAttribute('href'));
+}));

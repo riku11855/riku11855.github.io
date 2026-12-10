@@ -190,7 +190,7 @@ mark { background: none; color: var(--point); font-weight: 600; }
 @media (hover: none) { .card-over { display: none; } }
 
 @media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
+  html { scroll-behavior: smooth; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
   .rise { opacity: 1; transform: none; }
 }
@@ -418,3 +418,39 @@ p, li, dd, dt, .principles p, .flow p, .ai-how p, .big-body p, .sec-lead, .rows 
 .btn, .hero-cta a, .arrow-link, .next { font-size: 15px !important; }
 .hero-tag { font-size: 24px !important; }
 @media (max-width: 760px) { :root { --t-body: 15px; --t-card: 19px; --t-big: 20px; --t-sec: 28px; } .hero h1, .hero-name { font-size: 44px !important; } .hero-tag { font-size: 17px !important; } }
+
+/* 본문 안 강조 없앰: 같은 크기·굵기·색 */
+p strong, p mark, p b, li > p strong, .solve mark, .big-body p strong { background: none !important; color: inherit !important; font-weight: inherit !important; font-size: inherit !important; padding: 0 !important; }
+
+/* 글꼴 통일: 서브셋 SCDream 대신 전체 글자가 든 Pretendard 하나, 굵기 400/700 */
+:root { --font: "Pretendard", "Malgun Gothic", sans-serif; }
+html, body, body * { font-family: "Pretendard", "Malgun Gothic", sans-serif !important; }
+body * { font-weight: 400; }
+h1, h2, h3, b, strong, .btn, .arrow-link, .menu a.on, .mono, .blk, .pitch, .card h3, .big h3, .rail-h, .solve span { font-weight: 700 !important; }
+/* 큰 카드: 그림 열 빈칸 줄이기 */
+.big { align-items: center !important; }
+
+/* 목차: 본문과 겹치지 않게 폭 줄이고 넓은 화면에서만 표시, 부드러운 스크롤 */
+html { scroll-behavior: smooth !important; }
+.rail { width: 200px !important; right: 24px !important; display: none !important; }
+.rail a { padding: 8px 16px; }
+@media (min-width: 1760px) { .rail { display: flex !important; } }
+
+/* 글꼴: 에스코어드림 전체 파일(13,494자), 굵기 400/700 두 개 */
+@font-face { font-family: "SCDreamFull"; font-weight: 400; font-display: swap; src: url("assets/fonts/SCDream4.woff2") format("woff2"); }
+@font-face { font-family: "SCDreamFull"; font-weight: 700; font-display: swap; src: url("assets/fonts/SCDream6.woff2") format("woff2"); }
+:root { --font: "SCDreamFull", "Malgun Gothic", sans-serif; }
+html, body, body * { font-family: "SCDreamFull", "Malgun Gothic", sans-serif !important; }
+
+/* 최종: 글자 단계 13/15/17/24/44/64, 굵기 400/700만 */
+.logo { font-size: 17px !important; } .logo span { font-size: inherit !important; }
+.hero-tag, .hero-tag em { font-size: 24px !important; font-weight: 700 !important; }
+.scroll-cue span { font-size: 13px !important; }
+.role, dt, .mini .go { font-size: 15px !important; font-weight: 700 !important; }
+.mail-row .mail { font-size: 24px !important; }
+h2 mark, .creed mark { font-weight: 700 !important; }
+body *:not(h1):not(h2):not(h3):not(b):not(strong):not(dt):not(.role) { font-weight: 400; }
+b, strong, h1, h2, h3, .btn, .arrow-link, .mono, .pitch { font-weight: 700 !important; }
+.hero h1 span { font-size: 24px !important; }
+.creed, .creed mark { font-weight: 700 !important; }
+.zones li b { font-size: 13px !important; }
