@@ -1,0 +1,75 @@
+/* ===== 어두운 테마 + 오른쪽 목차 카드 (레퍼런스 구조) ===== */
+:root{--bg:#0d1015;--bg2:#161a21;--ink:#e9ecf1;--ink2:#9aa3af;--line:#262c36;--acc:#61CBF4;--acc2:#8b7cf6;--l:#61CBF4;--n:#e4e7ec;--d:#8b929c;--card:0 1px 0 rgba(255,255,255,.04) inset,0 10px 30px rgba(0,0,0,.35);--r:20px}
+body{background:radial-gradient(1200px 520px at 20% -10%,#16263a 0,#0d1015 70%) no-repeat,#0d1015;color:var(--ink)}
+html{scroll-padding-top:84px}
+.site{position:sticky;top:0;z-index:30;background:rgba(13,16,21,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.sitein{max-width:1400px;margin:0 auto;padding:14px 32px;display:flex;align-items:center;justify-content:space-between}
+.brand{font-weight:700;color:var(--ink);text-decoration:none;font-size:17px}
+.site nav{display:flex;gap:22px}.site nav a{color:var(--ink2);text-decoration:none;font-size:14px}.site nav a.cur,.site nav a:hover{color:var(--ink);font-weight:700}
+.wrap{max-width:1400px;margin:0 auto;padding:0 32px;padding-right:332px}
+.toc{position:fixed;top:92px;right:max(32px,calc((100vw - 1400px)/2 + 32px));width:268px;max-height:calc(100vh - 116px);overflow:auto;z-index:25;background:var(--bg2);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--card);padding:18px 14px}
+.tochd{margin:0 0 10px 10px;font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--ink2)}
+.toc ol{list-style:none;margin:0;padding:0}.toc li a{display:block;padding:6px 12px;border-radius:10px;border-left:3px solid transparent;color:var(--ink2);text-decoration:none;font-size:14px;line-height:1.4}
+.toc li.top1 a{color:var(--ink);font-weight:700;margin-top:6px}.toc li.sub a{padding-left:22px;font-size:13px}
+.toc li a:hover{background:#1d232c}.toc a.on{background:rgba(97,203,244,.12);border-left-color:var(--acc);color:var(--acc)}
+/* 첫 화면 */
+.hero{display:block;min-height:0;background:none;padding:40px 0 24px}.hero::after{display:none}
+.back{display:block;width:max-content;color:var(--ink2);text-decoration:none;font-size:14px;margin-bottom:22px}.back:hover{color:var(--ink)}
+.kicker{display:inline-block;font-weight:700;letter-spacing:.06em;font-size:15px;background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero h1{font-size:clamp(40px,5.6vw,72px);line-height:1.08;margin:8px 0 12px;letter-spacing:-.02em}
+.one{color:var(--ink2);font-size:clamp(17px,1.8vw,21px)}
+.cover{margin:28px 0 0;border-radius:24px;overflow:hidden;box-shadow:var(--card);aspect-ratio:16/8;background:#1d232c}.cover img{width:100%;height:100%;object-fit:cover}
+.meta{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:22px 0 0;padding:0}
+.meta li{display:flex;gap:8px;align-items:center;background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:14px;font-weight:700;box-shadow:0 1px 2px rgba(0,0,0,.2)}.meta span{color:var(--ink2);font-weight:400}
+.ovw{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:16px;margin-top:22px}
+.ovw>div{background:var(--bg2);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--card);padding:22px 24px}
+.kick2{margin:0 0 8px;font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--ink2)}
+.goalp{margin:0;font-size:17px;max-width:none}
+.cta{color:#111;margin:18px 0 0}
+.who{color:var(--ink);font-size:15px;line-height:1.8}.who a{color:var(--acc);text-decoration:none}
+/* 장 머리 */
+.ch{min-height:0;max-width:none;padding:96px 0 8px;display:block;text-align:left;border:0}
+.ch .lab{font-size:13px;font-weight:700;letter-spacing:.16em;color:var(--ink2)}
+.ch h2{font-size:clamp(34px,3.6vw,46px);margin:6px 0 8px;letter-spacing:-.01em}.chs{font-size:18px;margin:0}
+.pg,.grp{max-width:none;padding:40px 0}
+.grp{border-top:0;background:var(--bg2);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--card);padding:32px;margin:28px 0}
+.pg h3{font-size:clamp(26px,2.6vw,32px);letter-spacing:-.01em}
+.pno{font-size:12px;font-weight:700;letter-spacing:.14em}
+/* 카드 */
+.ipc,.rc,.tc,.box,.sc,.scg.one{background:var(--bg2);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--card)}
+.ipc figure img,.tc figure img{border-radius:14px}.ipc figure,.tc figure{padding:12px 12px 0}
+.ipc h4,.rc h4,.tc h4{padding:16px 18px 6px;font-size:19px}
+.ipc dt{color:var(--ink2);font-size:12px;letter-spacing:.08em}.ipc dd b,.rc .why b,.pick b,.lab2,.steps small{color:var(--acc)}
+.ref{border-top:1px solid var(--line)}
+.lab2{font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--ink2)}
+.rc{display:grid;grid-template-columns:minmax(0,1fr);}
+.rcg img{border-radius:12px}
+.lead{background:var(--bg2);border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:14px;box-shadow:var(--card)}.lead b{color:var(--acc)}
+.mapf,.chart,.fullp{border-radius:16px;border:1px solid var(--line);box-shadow:var(--card);background:var(--bg2)}
+.mapf figcaption,.chart figcaption,.fullp figcaption{background:var(--bg2);border-top:1px solid var(--line)}
+.tbl thead th{background:#11151b}.mainf{background:#11151b}.pick{background:#11151b}
+.ph{color:#111}
+/* 장면 탭 */
+.pills{gap:6px;background:#11151b;padding:6px;border-radius:14px;width:max-content;max-width:100%}
+.pill{background:transparent;border:0;color:var(--ink2);border-radius:10px}
+.pill.on{background:#262c36;color:var(--ink);box-shadow:none}.pill.on .si{background:var(--acc);color:#111}.si{background:#3a414c;color:#fff}
+.sc h3{padding:18px 22px}.side{padding:18px 22px}
+.more summary{color:var(--acc)}.more summary:hover{background:#11151b}
+.snext{border-color:var(--acc);color:var(--acc)}.snext:hover{color:#111}
+.znext{background:var(--bg2);color:var(--ink);box-shadow:var(--card)}
+.fnext{background:var(--bg2);color:var(--ink);box-shadow:var(--card)}.fnext:hover{color:#111}.fnext:hover small{color:#111}
+.tag{background:rgba(97,203,244,.08);border-color:rgba(97,203,244,.4)}
+/* 흰 선·흰 칸 기호는 색 그대로 두고 어두운 바탕 그대로 */
+.ln{border-top-color:#fff}
+
+.no{box-shadow:0 0 0 1px #fff}
+.rbar i{background:linear-gradient(90deg,var(--acc),var(--acc2))}
+/* 좁은 화면: 목차 카드는 위 가로 띠 */
+@media (max-width:1180px){
+.wrap{padding:0 20px}.sitein{padding:12px 20px}
+.toc{position:sticky;top:53px;right:auto;width:auto;max-height:none;margin:0;border-radius:0;border-width:0 0 1px;box-shadow:none;padding:8px 12px;overflow-x:auto}
+.tochd{display:none}.toc ol{display:flex;gap:4px}.toc li.sub{display:none}.toc li.top1 a{margin:0;white-space:nowrap;border-left:0;border-radius:999px;font-size:13px}
+html{scroll-padding-top:110px}}
+@media (max-width:860px){.ovw{grid-template-columns:1fr}.grp{padding:20px 16px}.site nav{gap:14px}.cover{aspect-ratio:16/10}.pills{width:auto}.ch{padding-top:64px}}
+
+.chart,.fullp,.botf{background:#fff}
