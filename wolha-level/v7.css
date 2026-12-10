@@ -1,0 +1,25 @@
+/* 규격: 글자 5단계 / 간격 8px 배수 */
+:root{--f-lab:13px;--f-body:17px;--f-card:24px;--f-sec:44px;--f-hero:64px;--pad:32px;--gap:24px}
+body{font-size:var(--f-body);line-height:1.7}
+main p,main dd,main li,.ovtxt p,.gc2 p,.ptxt p,.side2 p,.intro,.who2{font-size:var(--f-body)!important;line-height:1.7}
+.lab,.sh .lab,.kick2,.gno,.pmeta,.tc2 dt,.tochd,.meta span,.kicker{font-size:var(--f-lab)!important;letter-spacing:.12em;font-weight:700;line-height:1.4}
+.kicker{letter-spacing:.06em}
+.gc2 h3,.tc2 h3,.ptxt h3,.side2 b{font-size:var(--f-card)!important;line-height:1.35;margin:0 0 16px}
+.side2 b{font-size:var(--f-body)!important}
+.sh h2{font-size:var(--f-sec)!important;line-height:1.25;margin:0}
+.hero h1{font-size:var(--f-hero)!important;line-height:1.15;margin:8px 0 32px}
+.ovtxt .pbig{font-size:var(--f-card)!important;line-height:1.6;margin:0 0 24px}
+.meta li{font-size:15px}.toc li a,.bt,.gwhere a,.tag,.znext,.cnav>button{font-size:15px!important}
+/* 간격 */
+.sec{padding:120px 0 96px!important}.sh{margin-bottom:40px}.sh .lab{margin:0 0 8px}.intro{margin:16px 0 0}
+.hero{padding:48px 0 32px}.cover{margin:0}.meta{margin:24px 0 0;gap:8px}
+.ovw2,.gcs,.two{gap:var(--gap)}.side2{padding:var(--pad)}
+.track{gap:var(--gap)}.gc2{flex-basis:calc((100% - var(--gap))/2)!important;display:flex;flex-direction:column}
+.gc2>div{padding:var(--pad);flex:1;display:flex;flex-direction:column}.gc2 .gwhere{margin-top:auto}.gno{margin:0 0 8px!important}
+.tc2{grid-template-columns:1fr 1fr!important;margin:0 0 var(--gap)}.tc2>div{padding:var(--pad) 40px}.tc2 dt{margin-top:24px}.tc2 dd{margin:8px 0 0}
+.tc2 figure{align-self:stretch}.tc2 img{height:100%;aspect-ratio:auto;object-fit:contain}
+.beats{margin-top:0}.pane{padding:var(--pad);gap:var(--pad);grid-template-columns:1fr 1.6fr!important}.btabs{padding:8px}
+.fullv{margin:0}.endnav{margin-top:40px}
+@media (max-width:860px){:root{--f-body:16px;--f-card:20px;--f-sec:30px;--f-hero:40px;--pad:24px;--gap:16px}.sec{padding:80px 0 64px!important}.gc2{flex-basis:88%!important}.tc2,.pane{grid-template-columns:1fr!important}.tc2>div{padding:var(--pad)}}
+.back,.tc2 figcaption{font-size:var(--f-lab)!important}
+.fullv span{font-size:var(--f-card)!important}
