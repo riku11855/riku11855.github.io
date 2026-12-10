@@ -53,6 +53,10 @@ section[id]{scroll-margin-top:96px}
 @media(min-width:1181px){.wrap{padding-right:calc(268px + 96px)!important}}
 @media(min-width:1600px){.wrap{padding-right:calc(290px + 112px)!important}}
 .toc li a{transition:background .2s,color .2s}
+.zd{display:grid;grid-template-columns:auto 1fr;gap:10px 16px;margin:20px 0 0;padding:20px 0 0;border-top:1px solid #232a36}
+.zd dt{font-size:var(--f-lab)!important;font-weight:700;letter-spacing:.12em;color:var(--acc,#61cbf4);padding-top:3px}
+.zd dd{margin:0;font-size:var(--f-body)!important;line-height:1.6;color:#c9d1dc}
+.ptxt .zch{margin-top:20px}
 
 /* 글꼴 통일: 전체 글자가 든 Pretendard, 굵기 400/700 */
 @font-face { font-family: "PretendardFull"; src: url("../assets/fonts/PretendardVariable.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
