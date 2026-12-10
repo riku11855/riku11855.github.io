@@ -46,6 +46,13 @@ body,button,input{font-family:'Malgun Gothic','맑은 고딕','Apple SD Gothic N
 @media(max-width:900px){#goals .track,.tgrid{grid-template-columns:1fr}}
 #goals .cnav{display:none!important}
 .hero .core,main .core{font-size:28px!important;font-weight:600!important}
+/* 목차 간격 + 부드러운 스크롤 */
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+section[id]{scroll-margin-top:96px}
+@media(min-width:1181px){.wrap{padding-right:calc(268px + 96px)!important}}
+@media(min-width:1600px){.wrap{padding-right:calc(290px + 112px)!important}}
+.toc li a{transition:background .2s,color .2s}
 
 /* 글꼴 통일: 전체 글자가 든 Pretendard, 굵기 400/700 */
 @font-face { font-family: "PretendardFull"; src: url("../assets/fonts/PretendardVariable.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
