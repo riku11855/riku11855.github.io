@@ -354,3 +354,12 @@ a.big-shot .play { font-size: 26px; }
 .rail a span { opacity: 1; transform: none; }
 .rail a.on { border-left-color: var(--point); background: var(--point-soft); color: var(--point); }
 @media (max-width: 1639px) { .rail { display: none; } }
+
+/* 더 어두운 배경 */
+:root { --bg: #0a0b0d; --card: #13161a; --line: #23272e; }
+.top.solid { background: rgba(10, 11, 13, .94); }
+.hero-bg::after { background: linear-gradient(180deg, rgba(10, 11, 13, .35) 0%, rgba(10, 11, 13, .2) 40%, var(--bg) 100%); }
+.hero-bg img { filter: brightness(.5) saturate(.85); }
+#level .big-shot, .strip.moon a { background: #0a0b0d; }
+.big .strip figure, .solve, .intents li, .facts li, .zones li { background: #1a1d22; }
+.rail { background: rgba(19, 22, 26, .95); }
