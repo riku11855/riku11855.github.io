@@ -6,6 +6,20 @@ document.body.prepend(bar);
 const topBar = document.querySelector('.top');
 const heroImg = document.querySelector('.hero-bg img');
 
+// 오른쪽 목차를 섹션 이름(data-label)으로 만듭니다.
+const rail = document.querySelector('.rail');
+const railSecs = [...document.querySelectorAll('section[data-label]')];
+railSecs.forEach((sec) => {
+  const a = document.createElement('a');
+  a.href = '#' + sec.id;
+  a.innerHTML = '<span></span><i></i>';
+  a.querySelector('span').textContent = sec.dataset.label;
+  rail?.append(a);
+});
+const railLinks = rail ? [...rail.querySelectorAll('a')] : [];
+const cue = document.querySelector('.scroll-cue');
+const toTop = document.querySelector('.to-top');
+
 // 1. 지금 보는 섹션을 메뉴에서 강조하고, 진행 막대를 채웁니다.
 const navLinks = [...document.querySelectorAll('.menu a')];
 const targets = navLinks.map((a) => document.querySelector(a.getAttribute('href'))).filter(Boolean);
@@ -18,6 +32,15 @@ function onScroll() {
   const max = document.documentElement.scrollHeight - window.innerHeight;
   bar.style.setProperty('--p', max > 0 ? (window.scrollY / max).toFixed(4) : 0);
   topBar.classList.toggle('solid', window.scrollY > 40);
+  // 오른쪽 목차 · 맨 위로 버튼 · 첫 화면 스크롤 힌트
+  let cur = null;
+  railSecs.forEach((sec) => { if (sec.getBoundingClientRect().top <= line) cur = sec; });
+  if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) cur = railSecs[railSecs.length - 1];
+  railLinks.forEach((a, i) => a.classList.toggle('on', railSecs[i] === cur));
+  const past = window.scrollY > window.innerHeight * 0.6;
+  rail?.classList.toggle('show', past);
+  toTop?.classList.toggle('show', past);
+  cue?.classList.toggle('gone', window.scrollY > 60);
   // 첫 화면 배경은 글보다 느리게 움직입니다.
   if (heroImg && !reduceMotion && window.scrollY < window.innerHeight) heroImg.style.transform = `translateY(${window.scrollY * 0.3}px) scale(1.06)`;
 }
@@ -75,9 +98,9 @@ modal?.addEventListener('close', () => frame.replaceChildren());
 
 // 빌드 다운로드 주소가 없으면 준비 중으로 표시합니다.
 document.querySelectorAll('.build-btn').forEach((a) => {
-  if (a.dataset.href) { a.href = a.dataset.href; } else {
+  if (a.dataset.href) { a.href = a.dataset.href; } else if (a.dataset.pending) { a.remove(); } else {
     a.classList.add('is-pending');
     a.setAttribute('aria-disabled', 'true');
-    a.textContent = '빌드 준비 중';
+    a.textContent = a.dataset.pending || '빌드 준비 중';
   }
 });
