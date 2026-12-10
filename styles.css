@@ -418,3 +418,6 @@ p, li, dd, dt, .principles p, .flow p, .ai-how p, .big-body p, .sec-lead, .rows 
 .btn, .hero-cta a, .arrow-link, .next { font-size: 15px !important; }
 .hero-tag { font-size: 24px !important; }
 @media (max-width: 760px) { :root { --t-body: 15px; --t-card: 19px; --t-big: 20px; --t-sec: 28px; } .hero h1, .hero-name { font-size: 44px !important; } .hero-tag { font-size: 17px !important; } }
+
+/* 본문 안 강조 없앰: 같은 크기·굵기·색 */
+p strong, p mark, p b, li > p strong, .solve mark, .big-body p strong { background: none !important; color: inherit !important; font-weight: inherit !important; font-size: inherit !important; padding: 0 !important; }
