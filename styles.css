@@ -310,3 +310,13 @@ a.big-shot .play { font-size: 26px; }
 .big .strip { margin-top: 0; }
 @media (max-width: 1023px) { .big { grid-template-columns: minmax(0, 1fr); gap: 20px; } }
 @media (max-width: 760px) { .scroll-cue { display: none; } }
+
+/* 월하일검 레벨 핵심 */
+.pitch { margin-top: 14px; color: var(--text); font-size: var(--fs-head); font-weight: 700; line-height: 1.5; }
+.facts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.facts li { display: flex; align-items: baseline; gap: 6px; padding: 6px 12px; border-radius: 10px; background: var(--card); border: 1px solid var(--line); font-size: 13px; }
+.facts b { color: var(--point); font-size: 15px; }
+.strip.moon { grid-template-columns: minmax(0, .78fr) minmax(0, 2.2fr); align-items: stretch; }
+.strip.moon figure { display: flex; flex-direction: column; }
+.strip.moon a { flex: 1; display: flex; align-items: center; background: #fff; }
+@media (max-width: 760px) { .strip.moon { grid-template-columns: minmax(0, 1fr); } }
