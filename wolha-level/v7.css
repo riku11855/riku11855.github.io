@@ -57,9 +57,47 @@ section[id]{scroll-margin-top:96px}
 .zd dt{font-size:var(--f-lab)!important;font-weight:700;letter-spacing:.12em;color:var(--acc,#61cbf4);padding-top:3px}
 .zd dd{margin:0;font-size:var(--f-body)!important;line-height:1.6;color:#c9d1dc}
 .ptxt .zch{margin-top:20px}
-
-/* 글꼴 통일: 전체 글자가 든 Pretendard, 굵기 400/700 */
-@font-face { font-family: "PretendardFull"; src: url("../assets/fonts/PretendardVariable.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
-html, body, body * { font-family: "PretendardFull", "Malgun Gothic", sans-serif !important; }
-body *:not(h1):not(h2):not(h3):not(h4):not(b):not(strong):not(th) { font-weight: 400; }
-h1, h2, h3, h4, b, strong, th { font-weight: 700 !important; }
+/* 아이콘 독 (레퍼런스 Dock 효과) */
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.dockw{display:flex;justify-content:center;margin:28px 0 0;height:112px;align-items:flex-end}
+.dock{display:flex;align-items:flex-end;gap:12px;padding:10px 14px;border-radius:28px;background:rgba(30,37,48,.72);backdrop-filter:blur(10px);border:1px solid #2a3240;box-shadow:0 8px 30px rgba(0,0,0,.35);list-style:none;margin:0}
+.dock-item{position:relative;width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:#1c2330;border:1px solid #2a3240;cursor:default;outline:none;transition:width .18s cubic-bezier(.34,1.56,.64,1),height .18s cubic-bezier(.34,1.56,.64,1)}
+.dock-item svg{width:46%;height:46%;fill:none;stroke:var(--acc,#61cbf4);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.dock-item:nth-child(2n) svg{stroke:#b9a6f5}
+.dock-tip{position:absolute;left:50%;bottom:calc(100% + 10px);transform:translate(-50%,8px);opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;background:#e8edf3;color:#0d1117;padding:7px 12px;border-radius:10px;white-space:nowrap;text-align:center;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.dock-tip small{display:block;font-size:11px;letter-spacing:.12em;color:#5b6575;font-weight:700}
+.dock-tip b{display:block;font-size:15px;font-weight:700}
+.dock-item:hover .dock-tip,.dock-item:focus-visible .dock-tip,.dock-item.tip .dock-tip{opacity:1;transform:translate(-50%,0)}
+.dock-item:focus-visible{border-color:var(--acc,#61cbf4)}
+@media(max-width:700px){.dock{gap:6px;padding:8px 10px}.dock-item{width:40px;height:40px}.dockw{height:96px}}
+@media(prefers-reduced-motion:reduce){.dock-item,.dock-tip{transition:none}}
+.hero .dockw{grid-column:1/-1;width:100%;height:auto;min-height:112px;justify-content:center}
+.hero .dockw{max-width:none!important;width:100%!important;height:120px!important;min-height:0!important;margin:24px 0 0!important;padding:0!important}
+/* 독 다듬기 */
+.dock{gap:10px;padding:10px 12px;align-items:flex-end;will-change:contents}
+.dock-item{transition:border-color .2s,background .2s!important;background:#1a212c}
+.dock-item svg{width:24px;height:24px;stroke:var(--acc,#61cbf4)!important;transition:transform .2s}
+.dock-item:hover{border-color:#3a4658;background:#212a37}
+.dock-item:hover svg{transform:scale(1.25)}
+.dock-tip{bottom:calc(100% + 8px);transition:opacity .18s ease,transform .18s ease}
+.dock-tip::after{content:"";position:absolute;left:50%;top:100%;transform:translateX(-50%);border:6px solid transparent;border-top-color:#e8edf3}
+.hero .dockw{height:104px!important}
+@media(max-width:700px){.dock-item svg{width:18px;height:18px}}
+.dock-tip small{font-size:13px!important}
+.tc3>div{padding:28px var(--pad)}.tc3 .tcd:last-child{margin-bottom:0!important}
+/* 글꼴: Pretendard 전체판 */
+@font-face{font-family:"Pretendard";src:url("../assets/fonts/PretendardVariable.woff2") format("woff2");font-weight:100 900;font-display:swap}
+body,button,input{font-family:"Pretendard",-apple-system,"Malgun Gothic",sans-serif!important}
+/* 글자 크기 단계 정리 */
+.hero .core,main .core{font-size:var(--f-card)!important}
+.dock-tip b{font-size:var(--f-body)!important}
+.site a,.site nav a,header a{font-size:15px!important}
+/* 글꼴: 에스코어드림 (설치된 전체 글꼴 사용, 없으면 글꼴 전체를 Pretendard로) */
+@font-face{font-family:"SCDreamFull";src:local("S-Core Dream 4 Regular"),local("S-CoreDream-4Regular"),local("에스코어 드림 4 Regular");font-weight:400}
+@font-face{font-family:"SCDreamFull";src:local("S-Core Dream 6 Bold"),local("S-CoreDream-6Bold"),local("에스코어 드림 6 Bold");font-weight:700}
+body,button,input{font-family:"SCDreamFull","Pretendard",-apple-system,"Malgun Gothic",sans-serif!important}
+body *{font-weight:400}h1,h2,h3,b,strong,.lab,.kicker,.gno,.pmeta,.tochd,.bt.on,.dock-tip b,.zd dt,.core,.brand,dt,th{font-weight:700!important}
+/* 글꼴 확정: 에스코어드림 전체판 (4=400, 6=700) */
+@font-face{font-family:"SCDreamW";src:url("../assets/fonts/SCDream4.woff2") format("woff2"),url("../assets/fonts/SCDream4.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"SCDreamW";src:url("../assets/fonts/SCDream6.woff2") format("woff2"),url("../assets/fonts/SCDream6.woff2") format("woff2");font-weight:700;font-display:swap}
+body,button,input,h1,h2,h3,p,a,span,li,dt,dd,small,b,figcaption,footer{font-family:"SCDreamW",sans-serif!important}
