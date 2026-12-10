@@ -8,7 +8,7 @@
 <p class="one">교전 순서 / 동선 선택 / 기습 시점을 고르는 잠입</p>
 <a class="cta" href="#ch1">레벨 따라가기<i aria-hidden="true">↓</i></a>
 <!--WHO--></div><span class="cue" aria-hidden="true"></span></header>
-<nav class="top" aria-label="문서 목차"><a href="#ch1">기획 의도</a><a href="#ch2">레벨 설정</a><a href="#ch3">구간별 설계</a><a href="#g-동굴">동굴</a><a href="#g-숲">숲</a><a href="#g-초소">초소</a><a href="#g-폭포">폭포 ~ 절벽길</a><a href="#g-절벽집">절벽 집</a><a href="#g-주둔지">주둔지</a><a href="#end">선착장</a></nav>
+<nav class="top" aria-label="문서 목차"><a class="home" href="../">← 포트폴리오</a><a href="#ch1">기획 의도</a><a href="#ch2">레벨 설정</a><a href="#ch3">구간별 설계</a><a href="#g-동굴">동굴</a><a href="#g-숲">숲</a><a href="#g-초소">초소</a><a href="#g-폭포">폭포 ~ 절벽길</a><a href="#g-절벽집">절벽 집</a><a href="#g-주둔지">주둔지</a><a href="#end">선착장</a></nav>
 
 <section class="ch" id="ch1"><p class="lab">1</p><h2>기획 의도</h2><p class="chs">레벨 의도 / 설계 원칙 / 레벨 테마</p></section>
 <section class="pg" id="s-intent"><p class="pno">4쪽</p><h3>레벨 의도</h3>
@@ -130,12 +130,12 @@
 <article class="sc on"><div class="scg"><figure class="mainf"><img src="img/41-h71_m.webp" alt="선착장과 두 번째 보스" data-zoom loading="lazy"></figure>
 <div class="side"><p class="lab2">구간 목표</p><ul class="goal"><li>울타리로 막힌 주둔지를 빠져나오면 트인 물가가 나온다.</li><li>곧은 다리로 결전 장소를 미리 보이고, 위험 공격을 피할 단상을 넓게 둔다.</li></ul><p class="lab2">기호</p><ul class="sym"><li><span class="sw r" aria-hidden="true"></span><div><b>두 번째 보스</b><span>미야자키 히가시가 단상 위에서 기다린다.</span><span>다리 입구부터 보이게 단상과 다리를 일직선에 둔다.</span><span>걸어가며 결전 장소를 미리 본다.</span><span>다리가 곧아 체크포인트를 따로 두지 않는다.</span></div></li><li><span class="sw g" aria-hidden="true"></span><div><b>넓은 단상</b><span>위험 공격을 옆으로 피할 자리를 넉넉히 둔다.</span><span>단상 양옆 횃불이 결전 장소를 멀리서도 밝힌다.</span></div></li></ul></div></div>
 <figure class="botf"><img src="img/41-h71_b.webp" alt="선착장 지도상 현위치와 장면 그림" data-zoom loading="lazy"></figure></article>
-<p class="foot">선착장 보스를 쓰러뜨리면 레벨이 끝남</p><a class="znext" href="#top-hero">처음으로 <i aria-hidden="true">↑</i></a></section>
+<p class="foot">선착장 보스를 쓰러뜨리면 레벨이 끝남</p><div class="endnav"><a class="znext" href="#top-hero">처음으로 <i aria-hidden="true">↑</i></a><a class="znext" href="../">포트폴리오 홈 <i aria-hidden="true">←</i></a></div></section>
 <button class="fnext hide" type="button" aria-label="다음 부분으로 이동"></button><div class="lb" hidden><img alt="확대 그림"></div>
 <script>const SEQ=[["ch1", "기획 의도"], ["s-intent", "레벨 의도"], ["s-rule", "설계 원칙"], ["s-theme", "레벨 테마"], ["ch2", "레벨 설정"], ["s-ov", "레벨 개요"], ["s-comp", "전체 레벨 구성"], ["s-tempo", "레벨 완급"], ["ch3", "구간별 설계"], ["g-동굴", "동굴"], ["g-숲", "숲"], ["g-초소", "초소"], ["g-폭포", "폭포 ~ 절벽길"], ["g-절벽집", "절벽 집"], ["g-주둔지", "주둔지"], ["end", "선착장 두 번째 보스"]];
 {
 const seq=SEQ.map(([id,n])=>({el:document.getElementById(id),n})).filter(x=>x.el);
-const fb=document.querySelector('.fnext'),bar=document.querySelector('.rbar'),nav=[...document.querySelectorAll('.top a')];
+const fb=document.querySelector('.fnext'),bar=document.querySelector('.rbar'),nav=[...document.querySelectorAll('.top a[href^="#"]')];
 const navT=nav.map(a=>document.querySelector(a.getAttribute('href')));
 let cur=-2;
 function upd(){const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;bar.style.setProperty('--p',h>0?(y/h).toFixed(4):0);
