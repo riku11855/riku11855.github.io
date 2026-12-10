@@ -320,3 +320,37 @@ a.big-shot .play { font-size: 26px; }
 .strip.moon figure { display: flex; flex-direction: column; }
 .strip.moon a { flex: 1; display: flex; align-items: center; background: #fff; }
 @media (max-width: 760px) { .strip.moon { grid-template-columns: minmax(0, 1fr); } }
+
+/* ===== 레퍼런스 톤 맞춤 (레벨 기획서 요약판과 같은 색·탭·카드) ===== */
+:root { --bg: #0f1114; --card: #171a1f; --text: #e9ebee; --body: #a7adb6; --line: #2a2f37; --point: #61CBF4; --point-soft: rgba(97, 203, 244, .14); }
+.top.solid { background: rgba(15, 17, 20, .92); }
+.menu { gap: 4px; }
+.menu a { padding: 6px 14px; border-radius: 999px; border: 1px solid transparent; font-size: 13px; color: var(--body); transition: background .2s, color .2s, border-color .2s; }
+.menu a::after { display: none; }
+.menu a:hover { border-color: var(--point); color: var(--text); }
+.menu a.on { background: var(--point); color: #111; }
+.talk:hover { background: var(--point); }
+.btn-main { color: #111; }
+.btn-main:hover { background: #8fdcf8; }
+.hero-bg img { filter: brightness(.6) saturate(.85) hue-rotate(-8deg); }
+
+/* 섹션 머리: 번호 라벨 + 큰 제목 */
+.sec > .mono { font-family: var(--font); letter-spacing: .15em; font-size: 14px !important; }
+.sec h2 { font-size: clamp(30px, 3.6vw, 44px) !important; line-height: 1.2 !important; }
+
+/* 프로젝트 = 카드 한 장 (그림 + 꼬리표 붙은 글) */
+.big { padding: 28px; border-radius: 18px; background: var(--card); border: 1px solid var(--line); margin-bottom: 32px; }
+.big .strip figure, .solve, .intents li, .facts li, .zones li { background: #1e2228; }
+.blk { margin: 14px 0 4px; color: var(--point); font-size: 12px !important; font-weight: 700; letter-spacing: .14em; }
+.big-body > div > .blk:first-child { margin-top: 0; }
+.solve span { color: var(--point); letter-spacing: .14em; }
+.pills li.on { background: var(--point); color: #111; }
+
+/* 오른쪽 CHAPTERS 목차 상자 */
+.rail { gap: 0; padding: 14px 0 10px; width: 168px; right: 24px; border-radius: 14px; background: rgba(23, 26, 31, .94); border: 1px solid var(--line); }
+.rail-h { margin: 0 18px 8px; color: var(--body); font-size: 11px; letter-spacing: .18em; font-weight: 700; }
+.rail a { justify-content: flex-start; padding: 7px 18px; border-left: 2px solid transparent; font-size: 13px; }
+.rail a i { display: none; }
+.rail a span { opacity: 1; transform: none; }
+.rail a.on { border-left-color: var(--point); background: var(--point-soft); color: var(--point); }
+@media (max-width: 1639px) { .rail { display: none; } }
