@@ -75,7 +75,7 @@ mark { background: none; color: var(--point); font-weight: 600; }
 .sec { padding: 88px 0 24px; }
 .sec h2, .contact h2 { color: var(--text); font-size: clamp(26px, 3vw, 36px); font-weight: 700; letter-spacing: -.8px; line-height: 1.35; margin-bottom: 36px; }
 
-/* 철학 */
+/* 소개 */
 .creed { color: var(--text); font-size: clamp(28px, 3.4vw, 44px); font-weight: 700; letter-spacing: -1.2px; line-height: 1.38; }
 .principles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 44px; }
 .principles li, .flow li { padding: 24px 24px 26px; background: var(--card); border: 1px solid var(--line); border-radius: var(--r); transition: transform .35s var(--ease), border-color .3s; }
