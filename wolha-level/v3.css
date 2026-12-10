@@ -94,3 +94,7 @@ a{color:var(--acc)}img{display:block;max-width:100%}
 .ipc dl dd b{color:var(--acc)}
 .tgt .box b{font-size:17px}.tgt .box p:last-child{margin:4px 0 0;color:var(--ink2)}
 #s-comp .ovg{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+.badges{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:12px 0 0;padding:0}.badges li{font-size:13px;padding:3px 10px;border:1px solid rgba(255,255,255,.35);border-radius:4px;background:rgba(15,17,20,.5)}
+.goalp{max-width:620px;margin:12px 0 0;color:var(--ink)}
+.zch{display:flex;flex-wrap:wrap;align-items:center;gap:4px;margin:-6px 0 18px}.zch>span:first-child{color:var(--ink2);font-size:13px;margin-right:6px}
+.more{border-top:1px solid var(--line)}.more summary{cursor:pointer;padding:10px 18px;color:var(--acc);font-size:14px}.more summary:hover{background:#0b0d10}.more .botf{border-top:0}
