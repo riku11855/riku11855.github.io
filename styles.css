@@ -454,3 +454,8 @@ b, strong, h1, h2, h3, .btn, .arrow-link, .mono, .pitch { font-weight: 700 !impo
 .hero h1 span { font-size: 24px !important; }
 .creed, .creed mark { font-weight: 700 !important; }
 .zones li b { font-size: 13px !important; }
+
+/* 글꼴: Freesentation(가변) 하나, 굵기 400/700 */
+@font-face { font-family: "Freesentation"; font-weight: 100 900; font-display: swap; src: url("assets/fonts/FreesentationVF.woff2") format("woff2"); }
+:root { --font: "Freesentation", "Malgun Gothic", sans-serif; }
+html, body, body * { font-family: "Freesentation", "Malgun Gothic", sans-serif !important; }

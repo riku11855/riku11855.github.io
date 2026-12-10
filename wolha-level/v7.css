@@ -124,3 +124,10 @@ body,button,input,h1,h2,h3,p,a,span,li,dt,dd,small,b,figcaption,footer{font-fami
 .fnodes::before{left:28px;right:calc((100% - 72px)/7 - 28px)}
 body *[style*="600"],h1,h2,h3,.core,.bt.on,.brand,.cur{font-weight:700!important}
 .hero .core,main .core{font-weight:700!important}
+/* 글꼴 확정: Freesentation 가변 (400 / 700만 사용) */
+@font-face{font-family:"FreesentationW";src:url("../assets/fonts/FreesentationVF.woff2") format("woff2-variations"),url("../assets/fonts/FreesentationVF.woff2") format("woff2"),url("../assets/fonts/FreesentationVF.woff2") format("woff2");font-weight:100 800;font-display:swap}
+body,button,input,h1,h2,h3,p,a,span,li,dt,dd,small,b,figcaption,footer{font-family:"FreesentationW",sans-serif!important}
+
+/* 글꼴: Freesentation(가변) 하나, 굵기 400/700 */
+@font-face { font-family: "Freesentation"; font-weight: 100 900; font-display: swap; src: url("../assets/fonts/FreesentationVF.woff2") format("woff2"); }
+html, body, body * { font-family: "Freesentation", "Malgun Gothic", sans-serif !important; }
