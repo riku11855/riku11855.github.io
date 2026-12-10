@@ -190,7 +190,7 @@ mark { background: none; color: var(--point); font-weight: 600; }
 @media (hover: none) { .card-over { display: none; } }
 
 @media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
+  html { scroll-behavior: smooth; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
   .rise { opacity: 1; transform: none; }
 }
@@ -429,3 +429,9 @@ body * { font-weight: 400; }
 h1, h2, h3, b, strong, .btn, .arrow-link, .menu a.on, .mono, .blk, .pitch, .card h3, .big h3, .rail-h, .solve span { font-weight: 700 !important; }
 /* 큰 카드: 그림 열 빈칸 줄이기 */
 .big { align-items: center !important; }
+
+/* 목차: 본문과 겹치지 않게 폭 줄이고 넓은 화면에서만 표시, 부드러운 스크롤 */
+html { scroll-behavior: smooth !important; }
+.rail { width: 200px !important; right: 24px !important; display: none !important; }
+.rail a { padding: 8px 16px; }
+@media (min-width: 1760px) { .rail { display: flex !important; } }
