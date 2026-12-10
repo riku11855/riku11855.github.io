@@ -23,3 +23,10 @@ main p,main dd,main li,.ovtxt p,.gc2 p,.ptxt p,.side2 p,.intro,.who2{font-size:v
 @media (max-width:860px){:root{--f-body:16px;--f-card:20px;--f-sec:30px;--f-hero:40px;--pad:24px;--gap:16px}.sec{padding:80px 0 64px!important}.gc2{flex-basis:88%!important}.tc2,.pane{grid-template-columns:1fr!important}.tc2>div{padding:var(--pad)}}
 .back,.tc2 figcaption{font-size:var(--f-lab)!important}
 .fullv span{font-size:var(--f-card)!important}
+/* 본문 강조 없앰: 굵기·색 통일 */
+main p b,.pbig b,.lede b{color:inherit!important;font-weight:inherit!important}
+.tc2 dd:last-child{color:var(--ink)!important;font-weight:400!important}
+.ovtxt .pbig{font-weight:700}.ovtxt p:not(.pbig){color:var(--ink)}
+.gres{font-weight:400}
+.side2 p.lab,main p.lab{font-size:var(--f-lab)!important}
+.side2 p b{font-weight:700!important}
